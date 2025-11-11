@@ -1,0 +1,28 @@
+Uri: https://cdn.tailwindcss.com/3.4.17
+File Name: C:\Downloaded Web Sites\maint-eg.com\3.4.17
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap
+File Name: C:\Downloaded Web Sites\maint-eg.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf
+File Name: C:\Downloaded Web Sites\maint-eg.com\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hAc5W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf
+File Name: C:\Downloaded Web Sites\maint-eg.com\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hEk5W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf
+File Name: C:\Downloaded Web Sites\maint-eg.com\s\cairo\v31\SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-W1Q.ttf
+Content Type: font/ttf
+
+Uri: https://maint-eg.com/
+File Name: C:\Downloaded Web Sites\maint-eg.com\index.htm
+Content Type: text/html
+
+Uri: https://www.googletagmanager.com/gtag/js?id=AW-17641514277
+File Name: C:\Downloaded Web Sites\maint-eg.com\gtag\js
+Content Type: application/javascript
+
